@@ -2,7 +2,7 @@
 
 v2 · 31 December 2026 · [Download](https://github.com/zimfelix/forge-hammer-personal/archive/refs/tags/fork-v2.zip) · [Install in 1 minute](#installation)
 
-**Finished on 31 December 2026.** The goal was Arc 100. From here on the city beats every trick, so I have stopped playing. Everything stays online, nothing more is planned.
+**Finished on 31 December 2026.** The goal was Arc 100 as quick as possible. From here on event optimization and buying stuff beats every trick i could include in the extension, so ive stopped. Everything stays online, nothing more is planned.
 
 Behind the scenes, 5 minutes each: [Data science](DATA-SCIENCE.md) · [Engineering](ENGINEERING.md)
 
@@ -32,9 +32,9 @@ Behind the scenes, 5 minutes each: [Data science](DATA-SCIENCE.md) · [Engineeri
 
 **The bottleneck moves.** First FP are missing, then Arc blueprints, then gold blueprints. Whoever keeps collecting FP after that is solving yesterday's problem.
 
-**There is a ceiling.** The friends list ends at 140 places, the production of a city does not. Sniping pays off most early on, later the city wins.
+**There is a ceiling.** The friends list ends at 140 places, the production of a city does not. Sniping pays off most early on, 300K a week easy, later the city wins. 
 
-*One player, one world, 7 to 11 days of data. The last two points are partly my own estimate. More in [Data science](DATA-SCIENCE.md).*
+More in [Data science](DATA-SCIENCE.md).*
 
 ## Friends compass: the heart of it all
 
